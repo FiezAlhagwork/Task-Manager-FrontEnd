@@ -8,9 +8,9 @@ const Button = ({ children, isLoading, ...props }:ButtonProps) => {
       {...props}
       disabled={isLoading || props.disabled}
       className={`
-        btn-primary
-        ${isLoading ? "bg-blue-400" : "bg-primary hover:bg-blue-600/15 "}
-        ${props.disabled ? "opacity-50 cursor-not-allowed" : ""}
+        btn-primary text-white
+        ${isLoading ? "bg-blue-400" : "bg-primary"}
+        ${props.disabled ? "opacity-50 cursor-not-allowed" : "hover:bg-blue-600/15 hover:text-blue-600"}
       `}
     >
       {isLoading ? "Loading..." : children}
