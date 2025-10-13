@@ -15,7 +15,7 @@ const TextField = ({
   };
   return (
     <div>
-      <label className="text-[13px] text-slate-800  ">{label}</label>
+      <label className="text-[13px] text-slate-800">{label}</label>
       <div className="input-box">
         <input
           {...registration}
