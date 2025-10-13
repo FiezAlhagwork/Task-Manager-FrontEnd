@@ -8,7 +8,7 @@ const AuthLayout = ({ children }: { children: React.ReactNode }) => {
         {children}
       </div>
         {/* bg-url */}
-      <div className="hidden md:flex w-[40vw] h-screen items-center justify-center bg-blue-500 bg-cover bg-no-repeat bg-center overflow-hidden  ">
+      <div className="hidden md:flex w-[40vw] h-screen items-center justify-center bg-primary bg-cover bg-no-repeat bg-center overflow-hidden  ">
         <img src="" className="w-64 lg:w-[90%]" />
       </div>
     </div>
